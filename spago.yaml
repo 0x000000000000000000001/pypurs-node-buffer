@@ -1,0 +1,55 @@
+package:
+  name: node-buffer
+  dependencies:
+    - arraybuffer-types
+    - effect
+    - functions
+    - maybe
+    - nullable
+    - partial
+    - prelude
+    - st
+    - unsafe-coerce
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - foldable-traversable
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arraybuffer-types:
+      git: "https://github.com/0x000000000000000000001/pypurs-arraybuffer-types.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    functions:
+      git: "https://github.com/0x000000000000000000001/pypurs-functions.git"
+      ref: "main"
+    nullable:
+      git: "https://github.com/0x000000000000000000001/pypurs-nullable.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
+    unsafe-coerce:
+      git: "https://github.com/0x000000000000000000001/pypurs-unsafe-coerce.git"
+      ref: "main"
